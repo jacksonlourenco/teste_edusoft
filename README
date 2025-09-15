@@ -1,0 +1,9 @@
+Estrutura inicial do projeto:
+
+CONTROLLER - Tudo o que será executado.
+MODEL - Onde possui todas as classes.
+SERVICE - Onde terão todas as regras e validações.
+WEBAPP - FRONTEND da aplicação.
+
+Desta maneira, futuras implementações de código se tornam simples de serem realizadas em apenas um local do código.
+Além de que, ao termos outras pessoas visualizando o código é simples o entendimento!

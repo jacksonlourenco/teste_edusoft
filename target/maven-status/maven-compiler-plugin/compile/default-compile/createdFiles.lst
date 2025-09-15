@@ -1,0 +1,7 @@
+org\yourcompany\yourproject\controller\Main.class
+org\yourcompany\yourproject\service\RelatorioService.class
+org\yourcompany\yourproject\model\MockData.class
+org\yourcompany\yourproject\model\Aluno.class
+org\yourcompany\yourproject\model\Nota.class
+org\yourcompany\yourproject\service\AlunoService.class
+org\yourcompany\yourproject\controller\AlunoServlet.class

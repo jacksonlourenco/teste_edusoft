@@ -1,0 +1,4 @@
+0:0:0:0:0:0:0:1 - - [15/Sep/2025:09:43:11 -0300] "GET /edusoft HTTP/1.1" 302 - http-bio-9090-exec-1 0
+0:0:0:0:0:0:0:1 - - [15/Sep/2025:09:43:11 -0300] "GET /edusoft/ HTTP/1.1" 200 215 http-bio-9090-exec-2 341
+0:0:0:0:0:0:0:1 - - [15/Sep/2025:09:43:12 -0300] "GET /favicon.ico HTTP/1.1" 404 - http-bio-9090-exec-3 0
+0:0:0:0:0:0:0:1 - - [15/Sep/2025:09:43:13 -0300] "GET /edusoft/alunos HTTP/1.1" 200 5658 http-bio-9090-exec-4 54
